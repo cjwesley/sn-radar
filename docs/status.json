@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:14:09.914799+00:00",
+  "generated_at": "2026-12-02T02:41:27.717060+00:00",
   "status": [
     {
       "id": "yt-basico",
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.920556+00:00"
+      "fetched_at": "2026-12-02T02:41:23.719395+00:00"
     },
     {
       "id": "pod-break-point",
@@ -17,7 +17,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.977806+00:00"
+      "fetched_at": "2026-12-02T02:41:24.652011+00:00"
     },
     {
       "id": "pod-cj-the-duke",
@@ -26,70 +26,70 @@
       "ok": true,
       "items": 128,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:07.189227+00:00"
+      "fetched_at": "2026-12-02T02:41:24.666982+00:00"
     },
     {
       "id": "comm-all-articles",
       "name": "Community articles (all boards)",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/Community?interaction.style=blog",
-      "ok": true,
-      "items": 20,
-      "error": "",
-      "fetched_at": "2026-12-01T02:14:06.109707+00:00"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403",
+      "fetched_at": "2026-12-02T02:41:23.869083+00:00"
     },
     {
       "id": "comm-community-week",
       "name": "Community: Community Week blog (MVP Insights series)",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=community-week-blog",
-      "ok": true,
-      "items": 20,
-      "error": "",
-      "fetched_at": "2026-12-01T02:14:06.956341+00:00"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403",
+      "fetched_at": "2026-12-02T02:41:24.646716+00:00"
     },
     {
       "id": "comm-dev-advocate",
       "name": "Community: Developer advocate blog",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=developer-advocate-blog",
-      "ok": true,
-      "items": 20,
-      "error": "",
-      "fetched_at": "2026-12-01T02:14:06.122682+00:00"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403",
+      "fetched_at": "2026-12-02T02:41:23.890395+00:00"
     },
     {
       "id": "comm-dev-blog",
       "name": "Community: Developer blog",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=developer-blog",
-      "ok": true,
-      "items": 20,
-      "error": "",
-      "fetched_at": "2026-12-01T02:14:06.113220+00:00"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403",
+      "fetched_at": "2026-12-02T02:41:23.880282+00:00"
     },
     {
       "id": "comm-in-other-news",
       "name": "Community: In other news (MVP announcements and spotlights)",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=blog",
-      "ok": true,
-      "items": 20,
-      "error": "",
-      "fetched_at": "2026-12-01T02:14:06.910992+00:00"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403",
+      "fetched_at": "2026-12-02T02:41:24.567295+00:00"
     },
     {
       "id": "comm-now-platform",
       "name": "Community: Now Platform blog",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=now-platform-blog",
-      "ok": true,
-      "items": 20,
-      "error": "",
-      "fetched_at": "2026-12-01T02:14:06.134417+00:00"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403",
+      "fetched_at": "2026-12-02T02:41:23.915265+00:00"
     },
     {
       "id": "news-gnews",
       "name": "Google News: ServiceNow",
       "url": "https://news.google.com/rss/search?q=ServiceNow+when:30d&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 79,
+      "items": 95,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.456178+00:00"
+      "fetched_at": "2026-12-02T02:41:24.008527+00:00"
     },
     {
       "id": "blog-jace",
@@ -98,7 +98,7 @@
       "ok": true,
       "items": 344,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.329643+00:00"
+      "fetched_at": "2026-12-02T02:41:23.943299+00:00"
     },
     {
       "id": "yt-jace",
@@ -107,7 +107,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.921961+00:00"
+      "fetched_at": "2026-12-02T02:41:23.719990+00:00"
     },
     {
       "id": "yt-the-duke",
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.095016+00:00"
+      "fetched_at": "2026-12-02T02:41:23.858266+00:00"
     },
     {
       "id": "yt-servicenow",
@@ -125,7 +125,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.919329+00:00"
+      "fetched_at": "2026-12-02T02:41:23.717998+00:00"
     },
     {
       "id": "yt-sn911",
@@ -134,7 +134,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.920379+00:00"
+      "fetched_at": "2026-12-02T02:41:23.719198+00:00"
     },
     {
       "id": "yt-community",
@@ -143,7 +143,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.920215+00:00"
+      "fetched_at": "2026-12-02T02:41:23.718857+00:00"
     },
     {
       "id": "yt-devprogram",
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.919680+00:00"
+      "fetched_at": "2026-12-02T02:41:23.718353+00:00"
     },
     {
       "id": "yt-docs",
@@ -161,7 +161,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.919963+00:00"
+      "fetched_at": "2026-12-02T02:41:23.718617+00:00"
     },
     {
       "id": "blog-snelite",
@@ -170,7 +170,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.274552+00:00"
+      "fetched_at": "2026-12-02T02:41:23.920203+00:00"
     },
     {
       "id": "yt-guru",
@@ -179,7 +179,7 @@
       "ok": true,
       "items": 0,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:05.920930+00:00"
+      "fetched_at": "2026-12-02T02:41:23.719771+00:00"
     },
     {
       "id": "pod-insights",
@@ -188,7 +188,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.626842+00:00"
+      "fetched_at": "2026-12-02T02:41:24.091340+00:00"
     },
     {
       "id": "pod-community",
@@ -197,7 +197,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.596894+00:00"
+      "fetched_at": "2026-12-02T02:41:24.061959+00:00"
     },
     {
       "id": "pod-store-highlights",
@@ -206,16 +206,16 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.776889+00:00"
+      "fetched_at": "2026-12-02T02:41:24.266500+00:00"
     },
     {
       "id": "news-sn-blog-via-gnews",
       "name": "servicenow.com blog (via Google News)",
       "url": "https://news.google.com/rss/search?q=site:servicenow.com/blogs&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 21,
+      "items": 20,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.446727+00:00"
+      "fetched_at": "2026-12-02T02:41:23.943492+00:00"
     },
     {
       "id": "blog-snprotips",
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 50,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.175235+00:00"
+      "fetched_at": "2026-12-02T02:41:23.917778+00:00"
     },
     {
       "id": "pod-xentegra",
@@ -233,7 +233,7 @@
       "ok": true,
       "items": 55,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.794418+00:00"
+      "fetched_at": "2026-12-02T02:41:24.405858+00:00"
     },
     {
       "id": "yt-techtalk-bill",
@@ -242,7 +242,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.076333+00:00"
+      "fetched_at": "2026-12-02T02:41:23.843490+00:00"
     },
     {
       "id": "pod-change-agents",
@@ -251,7 +251,7 @@
       "ok": true,
       "items": 9,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.768061+00:00"
+      "fetched_at": "2026-12-02T02:41:24.180876+00:00"
     },
     {
       "id": "pod-honor-roll",
@@ -260,7 +260,7 @@
       "ok": true,
       "items": 11,
       "error": "",
-      "fetched_at": "2026-12-01T02:14:06.637604+00:00"
+      "fetched_at": "2026-12-02T02:41:24.102500+00:00"
     }
   ]
 }
