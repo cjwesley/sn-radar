@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T20:33:22.904081+00:00",
+"generated_at": "2026-12-06T07:39:13.168124+00:00",
 "items": [
 {
 "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPczNyc3RRalhjZENmRzhwU014bE84STY0clYzc1hFSVlIcG44eWpjRGxKdC1wLXAzTVgzSjMtT3h4OVhSemhqaExlUDRxSklZS3RpSHh3Y21IYzRTdDZrTGtudUxFaFhHczAxb3l2LWhycFVHU0JrTFlZa29NVFhIVDd5SW9rd0JqZGdVc3VLdlk2NW5YVUJOT25SYmtUTE1lT1U4Vm5KVm9LWk5HZVhEODN1a08?oc=5",
@@ -16,6 +16,23 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-05T20:33:20.121902+00:00",
+"tags": []
+},
+{
+"id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNV9lbGNZM2x0eXpoeDBuWjV1Q3BnYVdrS1Z6MUVHWjJKS05xZUg1cXpzVzBhUzN3WDlQbHhwaG1NTU5PZG84QU1wbHNrMG8?oc=5",
+"title": "NOW Stock Quote Price and Forecast",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNV9lbGNZM2x0eXpoeDBuWjV1Q3BnYVdrS1Z6MUVHWjJKS05xZUg1cXpzVzBhUzN3WDlQbHhwaG1NTU5PZG84QU1wbHNrMG8?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "CNN",
+"author": "",
+"published": "2026-12-04T21:18:59+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-09-19T15:54:55.621640+00:00",
 "tags": []
 },
 {
@@ -223,20 +240,20 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNV9lbGNZM2x0eXpoeDBuWjV1Q3BnYVdrS1Z6MUVHWjJKS05xZUg1cXpzVzBhUzN3WDlQbHhwaG1NTU5PZG84QU1wbHNrMG8?oc=5",
-"title": "NOW Stock Quote Price and Forecast",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNV9lbGNZM2x0eXpoeDBuWjV1Q3BnYVdrS1Z6MUVHWjJKS05xZUg1cXpzVzBhUzN3WDlQbHhwaG1NTU5PZG84QU1wbHNrMG8?oc=5",
+"id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zSTdHQWd3LVdDdmZVS0NDX05ibzltQnBhUFl1ZzVpdmpZby1zdEdkNnFyR0NMcG5oZUV4cGVLS1VYeERfaGVGRTdKNDAtQUxO?oc=5",
+"title": "ServiceNow, Inc. (NOW) stock price, news, quote and history",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zSTdHQWd3LVdDdmZVS0NDX05ibzltQnBhUFl1ZzVpdmpZby1zdEdkNnFyR0NMcG5oZUV4cGVLS1VYeERfaGVGRTdKNDAtQUxO?oc=5",
 "source_id": "news-gnews",
 "source": "Google News: ServiceNow",
 "type": "news",
 "group": "press",
-"via": "CNN",
+"via": "Yahoo Finance Singapore",
 "author": "",
-"published": "2026-12-04T05:08:01+00:00",
+"published": "2026-12-04T07:16:57+00:00",
 "summary": "",
 "thumbnail": "",
 "duration": "",
-"first_seen": "2026-09-19T15:54:55.621640+00:00",
+"first_seen": "2026-12-06T07:39:11.154074+00:00",
 "tags": []
 },
 {
@@ -1988,23 +2005,6 @@
 "thumbnail": "https://i3.ytimg.com/vi/n1Bv8Q81UU4/hqdefault.jpg",
 "duration": "",
 "first_seen": "2026-12-01T02:14:06.109316+00:00",
-"tags": []
-},
-{
-"id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMa1NranhjRW9EMjBkbnJrS28xN1A2WFZIejVjSUc3SDIybHM0aHNmcm9RdmhBbGVkaVI4Rnc4R25UVWxBdndiWWs4R01kVlUz?oc=5",
-"title": "ServiceNow, Inc. (NOW) stock price, news, quote and history",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMa1NranhjRW9EMjBkbnJrS28xN1A2WFZIejVjSUc3SDIybHM0aHNmcm9RdmhBbGVkaVI4Rnc4R25UVWxBdndiWWs4R01kVlUz?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "Yahoo Finance UK",
-"author": "",
-"published": "2026-11-30T11:53:22+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-01T02:14:06.954715+00:00",
 "tags": []
 },
 {
@@ -5359,23 +5359,6 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkpQYzFURnlDckVvdzh6T0Y2cGRvSDhOeG5aa0swS3dvU1VzU01raGZ4ajh6MnV0bDRzRTdiY0d0X0tnZ3RUeGt4a3VzNXFpRlBPaG5NVlR6Mmd5WE9NcUFQYzdOZENpR1pJUUFrdzFXeWh6WGhSNmxSNWNXZ2tvRm95clRlY3pMWEZNenE1Y0dSM2c?oc=5",
-"title": "What Is Driving ServiceNow Stock?",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkpQYzFURnlDckVvdzh6T0Y2cGRvSDhOeG5aa0swS3dvU1VzU01raGZ4ajh6MnV0bDRzRTdiY0d0X0tnZ3RUeGt4a3VzNXFpRlBPaG5NVlR6Mmd5WE9NcUFQYzdOZENpR1pJUUFrdzFXeWh6WGhSNmxSNWNXZ2tvRm95clRlY3pMWEZNenE1Y0dSM2c?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "Yahoo Finance",
-"author": "",
-"published": "2026-11-18T12:58:38+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-11-18T20:35:22.310338+00:00",
-"tags": []
-},
-{
 "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU1iT3I3aTNQbG5lUVQyaGpxampNYlRSNVVJWTl6bnJwUUlDeWl6djFCWkMwTVhWZTIya2t0MDQ1eGtHWkl5X3RWS0x1NjFvODdQUFhrZ1E1a0FlR1RQOGpuUEVhQ0RGX3ZvVjdhNzhucUJxUWZPYW1Ib1hIVGl0a0V5UVV5N1lhcldLV0lWMF9sT0luN1RMS2swSldjZFhJcXhfRU92cHAza2kza2M3dmxPUG9FT2xmMFlnNWxmbGw2UmlSQ1dnZVdHdks1Qzh6?oc=5",
 "title": "ServiceNow, Inc. $NOW Stock Position Lifted by Voya Investment Management LLC",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU1iT3I3aTNQbG5lUVQyaGpxampNYlRSNVVJWTl6bnJwUUlDeWl6djFCWkMwTVhWZTIya2t0MDQ1eGtHWkl5X3RWS0x1NjFvODdQUFhrZ1E1a0FlR1RQOGpuUEVhQ0RGX3ZvVjdhNzhucUJxUWZPYW1Ib1hIVGl0a0V5UVV5N1lhcldLV0lWMF9sT0luN1RMS2swSldjZFhJcXhfRU92cHAza2kza2M3dmxPUG9FT2xmMFlnNWxmbGw2UmlSQ1dnZVdHdks1Qzh6?oc=5",
@@ -5526,6 +5509,23 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-11-25T21:44:24.543325+00:00",
+"tags": []
+},
+{
+"id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkpQYzFURnlDckVvdzh6T0Y2cGRvSDhOeG5aa0swS3dvU1VzU01raGZ4ajh6MnV0bDRzRTdiY0d0X0tnZ3RUeGt4a3VzNXFpRlBPaG5NVlR6Mmd5WE9NcUFQYzdOZENpR1pJUUFrdzFXeWh6WGhSNmxSNWNXZ2tvRm95clRlY3pMWEZNenE1Y0dSM2c?oc=5",
+"title": "What Is Driving ServiceNow Stock?",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkpQYzFURnlDckVvdzh6T0Y2cGRvSDhOeG5aa0swS3dvU1VzU01raGZ4ajh6MnV0bDRzRTdiY0d0X0tnZ3RUeGt4a3VzNXFpRlBPaG5NVlR6Mmd5WE9NcUFQYzdOZENpR1pJUUFrdzFXeWh6WGhSNmxSNWNXZ2tvRm95clRlY3pMWEZNenE1Y0dSM2c?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "Yahoo Finance",
+"author": "",
+"published": "2026-11-18T08:00:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-11-18T20:35:22.310338+00:00",
 "tags": []
 },
 {
