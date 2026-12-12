@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:12:43.864082+00:00",
+  "generated_at": "2026-12-12T09:38:59.236984+00:00",
   "status": [
     {
       "id": "yt-basico",
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.063952+00:00"
+      "fetched_at": "2026-12-12T09:38:53.837923+00:00"
     },
     {
       "id": "pod-break-point",
@@ -17,7 +17,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.521726+00:00"
+      "fetched_at": "2026-12-12T09:38:54.546743+00:00"
     },
     {
       "id": "pod-cj-the-duke",
@@ -26,7 +26,7 @@
       "ok": true,
       "items": 128,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.554354+00:00"
+      "fetched_at": "2026-12-12T09:38:54.581201+00:00"
     },
     {
       "id": "comm-all-articles",
@@ -35,7 +35,7 @@
       "ok": false,
       "items": 0,
       "error": "HTTP 403",
-      "fetched_at": "2026-12-11T15:12:40.151881+00:00"
+      "fetched_at": "2026-12-12T09:38:53.992874+00:00"
     },
     {
       "id": "comm-community-week",
@@ -44,7 +44,7 @@
       "ok": false,
       "items": 0,
       "error": "HTTP 403",
-      "fetched_at": "2026-12-11T15:12:40.463333+00:00"
+      "fetched_at": "2026-12-12T09:38:54.458946+00:00"
     },
     {
       "id": "comm-dev-advocate",
@@ -53,7 +53,7 @@
       "ok": false,
       "items": 0,
       "error": "HTTP 403",
-      "fetched_at": "2026-12-11T15:12:40.180612+00:00"
+      "fetched_at": "2026-12-12T09:38:54.016128+00:00"
     },
     {
       "id": "comm-dev-blog",
@@ -62,7 +62,7 @@
       "ok": false,
       "items": 0,
       "error": "HTTP 403",
-      "fetched_at": "2026-12-11T15:12:40.162686+00:00"
+      "fetched_at": "2026-12-12T09:38:53.994366+00:00"
     },
     {
       "id": "comm-in-other-news",
@@ -71,7 +71,7 @@
       "ok": false,
       "items": 0,
       "error": "HTTP 403",
-      "fetched_at": "2026-12-11T15:12:40.449194+00:00"
+      "fetched_at": "2026-12-12T09:38:54.424507+00:00"
     },
     {
       "id": "comm-now-platform",
@@ -80,7 +80,7 @@
       "ok": false,
       "items": 0,
       "error": "HTTP 403",
-      "fetched_at": "2026-12-11T15:12:40.190084+00:00"
+      "fetched_at": "2026-12-12T09:38:54.026232+00:00"
     },
     {
       "id": "news-gnews",
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.230954+00:00"
+      "fetched_at": "2026-12-12T09:38:54.131501+00:00"
     },
     {
       "id": "blog-jace",
@@ -98,7 +98,7 @@
       "ok": true,
       "items": 344,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.212994+00:00"
+      "fetched_at": "2026-12-12T09:38:54.130042+00:00"
     },
     {
       "id": "yt-jace",
@@ -107,7 +107,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.064904+00:00"
+      "fetched_at": "2026-12-12T09:38:53.838802+00:00"
     },
     {
       "id": "yt-the-duke",
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.138177+00:00"
+      "fetched_at": "2026-12-12T09:38:53.988182+00:00"
     },
     {
       "id": "yt-servicenow",
@@ -125,7 +125,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.062569+00:00"
+      "fetched_at": "2026-12-12T09:38:53.836061+00:00"
     },
     {
       "id": "yt-sn911",
@@ -134,7 +134,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.063684+00:00"
+      "fetched_at": "2026-12-12T09:38:53.837591+00:00"
     },
     {
       "id": "yt-community",
@@ -143,7 +143,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.063499+00:00"
+      "fetched_at": "2026-12-12T09:38:53.837218+00:00"
     },
     {
       "id": "yt-devprogram",
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.062968+00:00"
+      "fetched_at": "2026-12-12T09:38:53.836462+00:00"
     },
     {
       "id": "yt-docs",
@@ -161,7 +161,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.063262+00:00"
+      "fetched_at": "2026-12-12T09:38:53.836844+00:00"
     },
     {
       "id": "blog-snelite",
@@ -170,7 +170,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.191259+00:00"
+      "fetched_at": "2026-12-12T09:38:54.042749+00:00"
     },
     {
       "id": "yt-guru",
@@ -179,7 +179,7 @@
       "ok": true,
       "items": 0,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.064537+00:00"
+      "fetched_at": "2026-12-12T09:38:53.838472+00:00"
     },
     {
       "id": "pod-insights",
@@ -188,7 +188,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.238064+00:00"
+      "fetched_at": "2026-12-12T09:38:54.148412+00:00"
     },
     {
       "id": "pod-community",
@@ -197,7 +197,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.237384+00:00"
+      "fetched_at": "2026-12-12T09:38:54.131978+00:00"
     },
     {
       "id": "pod-store-highlights",
@@ -206,16 +206,16 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.321115+00:00"
+      "fetched_at": "2026-12-12T09:38:54.386421+00:00"
     },
     {
       "id": "news-sn-blog-via-gnews",
       "name": "servicenow.com blog (via Google News)",
       "url": "https://news.google.com/rss/search?q=site:servicenow.com/blogs&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 22,
+      "items": 21,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.221356+00:00"
+      "fetched_at": "2026-12-12T09:38:54.130530+00:00"
     },
     {
       "id": "blog-snprotips",
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 50,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.190625+00:00"
+      "fetched_at": "2026-12-12T09:38:54.041521+00:00"
     },
     {
       "id": "pod-xentegra",
@@ -233,7 +233,7 @@
       "ok": true,
       "items": 55,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.440045+00:00"
+      "fetched_at": "2026-12-12T09:38:54.395238+00:00"
     },
     {
       "id": "yt-techtalk-bill",
@@ -242,7 +242,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.094002+00:00"
+      "fetched_at": "2026-12-12T09:38:53.983714+00:00"
     },
     {
       "id": "pod-change-agents",
@@ -251,7 +251,7 @@
       "ok": true,
       "items": 9,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.288063+00:00"
+      "fetched_at": "2026-12-12T09:38:54.198766+00:00"
     },
     {
       "id": "pod-honor-roll",
@@ -260,7 +260,7 @@
       "ok": true,
       "items": 11,
       "error": "",
-      "fetched_at": "2026-12-11T15:12:40.272639+00:00"
+      "fetched_at": "2026-12-12T09:38:54.149270+00:00"
     }
   ]
 }
