@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:51:36.136769+00:00",
+  "generated_at": "2026-12-18T22:02:36.969498+00:00",
   "status": [
     {
       "id": "yt-basico",
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.014021+00:00"
+      "fetched_at": "2026-12-18T22:02:30.411368+00:00"
     },
     {
       "id": "pod-break-point",
@@ -17,7 +17,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.758105+00:00"
+      "fetched_at": "2026-12-18T22:02:32.409783+00:00"
     },
     {
       "id": "pod-cj-the-duke",
@@ -26,61 +26,61 @@
       "ok": true,
       "items": 128,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.774335+00:00"
+      "fetched_at": "2026-12-18T22:02:32.551863+00:00"
     },
     {
       "id": "comm-all-articles",
       "name": "Community articles (all boards)",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/Community?interaction.style=blog",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403",
-      "fetched_at": "2026-12-18T12:51:33.131839+00:00"
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "fetched_at": "2026-12-18T22:02:30.644035+00:00"
     },
     {
       "id": "comm-community-week",
       "name": "Community: Community Week blog (MVP Insights series)",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=community-week-blog",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403",
-      "fetched_at": "2026-12-18T12:51:33.726145+00:00"
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "fetched_at": "2026-12-18T22:02:32.257008+00:00"
     },
     {
       "id": "comm-dev-advocate",
       "name": "Community: Developer advocate blog",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=developer-advocate-blog",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403",
-      "fetched_at": "2026-12-18T12:51:33.176955+00:00"
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "fetched_at": "2026-12-18T22:02:30.680311+00:00"
     },
     {
       "id": "comm-dev-blog",
       "name": "Community: Developer blog",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=developer-blog",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403",
-      "fetched_at": "2026-12-18T12:51:33.175544+00:00"
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "fetched_at": "2026-12-18T22:02:30.660192+00:00"
     },
     {
       "id": "comm-in-other-news",
       "name": "Community: In other news (MVP announcements and spotlights)",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=blog",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403",
-      "fetched_at": "2026-12-18T12:51:33.628638+00:00"
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "fetched_at": "2026-12-18T22:02:32.220507+00:00"
     },
     {
       "id": "comm-now-platform",
       "name": "Community: Now Platform blog",
       "url": "https://www.servicenow.com/community/s/cgfwn76974/rss/board?board.id=now-platform-blog",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403",
-      "fetched_at": "2026-12-18T12:51:33.191946+00:00"
+      "ok": true,
+      "items": 20,
+      "error": "",
+      "fetched_at": "2026-12-18T22:02:30.707145+00:00"
     },
     {
       "id": "news-gnews",
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.229341+00:00"
+      "fetched_at": "2026-12-18T22:02:31.383720+00:00"
     },
     {
       "id": "blog-jace",
@@ -98,7 +98,7 @@
       "ok": true,
       "items": 344,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.226183+00:00"
+      "fetched_at": "2026-12-18T22:02:31.312535+00:00"
     },
     {
       "id": "yt-jace",
@@ -107,7 +107,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.014503+00:00"
+      "fetched_at": "2026-12-18T22:02:30.412382+00:00"
     },
     {
       "id": "yt-the-duke",
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.119658+00:00"
+      "fetched_at": "2026-12-18T22:02:30.608837+00:00"
     },
     {
       "id": "yt-servicenow",
@@ -125,7 +125,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.012762+00:00"
+      "fetched_at": "2026-12-18T22:02:30.409283+00:00"
     },
     {
       "id": "yt-sn911",
@@ -134,7 +134,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.013835+00:00"
+      "fetched_at": "2026-12-18T22:02:30.410681+00:00"
     },
     {
       "id": "yt-community",
@@ -143,7 +143,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.013639+00:00"
+      "fetched_at": "2026-12-18T22:02:30.410282+00:00"
     },
     {
       "id": "yt-devprogram",
@@ -152,7 +152,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.013123+00:00"
+      "fetched_at": "2026-12-18T22:02:30.409605+00:00"
     },
     {
       "id": "yt-docs",
@@ -161,7 +161,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.013374+00:00"
+      "fetched_at": "2026-12-18T22:02:30.409963+00:00"
     },
     {
       "id": "blog-snelite",
@@ -170,7 +170,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.218890+00:00"
+      "fetched_at": "2026-12-18T22:02:31.219545+00:00"
     },
     {
       "id": "yt-guru",
@@ -179,7 +179,7 @@
       "ok": true,
       "items": 0,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.014321+00:00"
+      "fetched_at": "2026-12-18T22:02:30.412094+00:00"
     },
     {
       "id": "pod-insights",
@@ -188,7 +188,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.254028+00:00"
+      "fetched_at": "2026-12-18T22:02:31.512423+00:00"
     },
     {
       "id": "pod-community",
@@ -197,7 +197,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.247076+00:00"
+      "fetched_at": "2026-12-18T22:02:31.451729+00:00"
     },
     {
       "id": "pod-store-highlights",
@@ -206,7 +206,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.539481+00:00"
+      "fetched_at": "2026-12-18T22:02:31.768097+00:00"
     },
     {
       "id": "news-sn-blog-via-gnews",
@@ -215,7 +215,7 @@
       "ok": true,
       "items": 22,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.226654+00:00"
+      "fetched_at": "2026-12-18T22:02:31.334769+00:00"
     },
     {
       "id": "blog-snprotips",
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 50,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.217960+00:00"
+      "fetched_at": "2026-12-18T22:02:30.875013+00:00"
     },
     {
       "id": "pod-xentegra",
@@ -233,7 +233,7 @@
       "ok": true,
       "items": 55,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.620664+00:00"
+      "fetched_at": "2026-12-18T22:02:32.071423+00:00"
     },
     {
       "id": "yt-techtalk-bill",
@@ -242,7 +242,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.069543+00:00"
+      "fetched_at": "2026-12-18T22:02:30.476247+00:00"
     },
     {
       "id": "pod-change-agents",
@@ -251,7 +251,7 @@
       "ok": true,
       "items": 9,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.378426+00:00"
+      "fetched_at": "2026-12-18T22:02:31.752324+00:00"
     },
     {
       "id": "pod-honor-roll",
@@ -260,7 +260,7 @@
       "ok": true,
       "items": 11,
       "error": "",
-      "fetched_at": "2026-12-18T12:51:33.295399+00:00"
+      "fetched_at": "2026-12-18T22:02:31.705837+00:00"
     }
   ]
 }
