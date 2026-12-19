@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T12:16:29.682162+00:00",
+"generated_at": "2026-12-19T17:11:42.353880+00:00",
 "items": [
 {
 "id": "https://www.youtube.com/watch?v=uQNQgiFzvTU",
@@ -583,8 +583,8 @@
 "id": "https://www.servicenow.com/community/developer-blog/servicenow-source-control-with-github-complete-practical-guide/ba-p/3629954",
 "title": "ServiceNow Source Control with GitHub - Complete Practical Guide",
 "url": "https://www.servicenow.com/community/developer-blog/servicenow-source-control-with-github-complete-practical-guide/ba-p/3629954",
-"source_id": "comm-all-articles",
-"source": "Community articles (all boards)",
+"source_id": "comm-dev-blog",
+"source": "Community: Developer blog",
 "type": "community",
 "group": "official",
 "via": "",
@@ -1811,8 +1811,8 @@
 "id": "https://www.servicenow.com/community/developer-blog/live-connect-where-the-value-can-be-seen/ba-p/3623220",
 "title": "Live Connect - where the value can be seen",
 "url": "https://www.servicenow.com/community/developer-blog/live-connect-where-the-value-can-be-seen/ba-p/3623220",
-"source_id": "comm-all-articles",
-"source": "Community articles (all boards)",
+"source_id": "comm-dev-blog",
+"source": "Community: Developer blog",
 "type": "community",
 "group": "official",
 "via": "",
