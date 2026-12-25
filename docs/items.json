@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T06:08:22.573327+00:00",
+"generated_at": "2026-12-25T13:53:47.094956+00:00",
 "items": [
 {
 "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVmhQX0g4WkxEYVUzWUpqbWYwOXpnM3FXZ3NuN2p3a1JiaW1KS1ozeFJnOEMtNURlekpTSUV4eHc2VmdqQWNnZGp0b0xRZ3ZmZkhmMGdZYThoSmtpV3ozZWx6eHBUR3RGWWJ2enZMbXd0X1M2V0RGUkxPZUdOajBqVWhFbHFMSmRNSjdvT1VaWTQ1S3Y5RUhuVm1CcWVILVhTNlZxbEl1UWd6d1JNRi1VRTg0WVlBQ09rYXVDNnVnWk9iVVlr?oc=5",
@@ -30566,74 +30566,6 @@
 "thumbnail": "https://i4.ytimg.com/vi/37q91u3Zz8s/hqdefault.jpg",
 "duration": "",
 "first_seen": "2026-09-26T16:26:22.974492+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=q8iEjjP21MI",
-"title": "ServiceNow HAM 2026 | What are Asset Transfer order?",
-"url": "https://www.youtube.com/watch?v=q8iEjjP21MI",
-"source_id": "yt-sn911",
-"source": "ServiceNow 911",
-"type": "video",
-"group": "creator",
-"via": "",
-"author": "ServiceNow 911",
-"published": "2026-09-26T10:53:10+00:00",
-"summary": "ServiceNow HAM 2026 | What are Asset Transfer order? ----------------------------------------------------------------------------------------------------------------------- 🚀 Below are my top contributions to the ServiceNow Community :- 🎯 Link To tech documents -...",
-"thumbnail": "https://i2.ytimg.com/vi/q8iEjjP21MI/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-09-26T11:28:27.590190+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=YbfLkj79G84",
-"title": "ServiceNow Flow Designer Scenario | Video 4 - Flow Designer Error Handeling",
-"url": "https://www.youtube.com/watch?v=YbfLkj79G84",
-"source_id": "yt-sn911",
-"source": "ServiceNow 911",
-"type": "video",
-"group": "creator",
-"via": "",
-"author": "ServiceNow 911",
-"published": "2026-09-26T09:03:42+00:00",
-"summary": "ServiceNow Flow Designer Scenario | Video 4 - Flow Designer Error Handeling ----------------------------------------------------------------------------------------------------------------------- 🚀 Below are my top contributions to the ServiceNow Community :- 🎯 Link To tech documents -...",
-"thumbnail": "https://i2.ytimg.com/vi/YbfLkj79G84/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-09-26T11:28:27.590384+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=1CiGS4c7V98",
-"title": "Task Plan Template Creation Agentic Workflow",
-"url": "https://www.youtube.com/watch?v=1CiGS4c7V98",
-"source_id": "yt-community",
-"source": "ServiceNow Community",
-"type": "video",
-"group": "official",
-"via": "",
-"author": "ServiceNow Community",
-"published": "2026-09-26T07:00:10+00:00",
-"summary": "",
-"thumbnail": "https://i2.ytimg.com/vi/1CiGS4c7V98/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-09-26T11:28:27.495524+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=DMIgJ4-1qXY",
-"title": "Mobile adaptive playbooks",
-"url": "https://www.youtube.com/watch?v=DMIgJ4-1qXY",
-"source_id": "yt-community",
-"source": "ServiceNow Community",
-"type": "video",
-"group": "official",
-"via": "",
-"author": "ServiceNow Community",
-"published": "2026-09-26T07:00:01+00:00",
-"summary": "",
-"thumbnail": "https://i1.ytimg.com/vi/DMIgJ4-1qXY/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-09-26T11:28:27.495587+00:00",
 "tags": []
 }
 ]
