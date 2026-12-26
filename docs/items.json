@@ -1,6 +1,23 @@
 {
-"generated_at": "2026-12-26T13:12:42.475589+00:00",
+"generated_at": "2026-12-26T21:54:38.797564+00:00",
 "items": [
+{
+"id": "https://www.youtube.com/watch?v=rSF6nt0TAvo",
+"title": "When Semantics Become Responsibility: The Human Side of Knowledge Graphs with Tara Raafat",
+"url": "https://www.youtube.com/watch?v=rSF6nt0TAvo",
+"source_id": "yt-community",
+"source": "ServiceNow Community",
+"type": "video",
+"group": "official",
+"via": "",
+"author": "ServiceNow Community",
+"published": "2026-12-26T15:40:19+00:00",
+"summary": "Tara Raafat, Head of semantic metadata and knowledge graph at Bloomberg, joins Juan and Tim to discuss the human side of knowledge graph: a record of how people understand their business, written down so a machine can use it. Tara's position is that this is a human project before it is a technical one. Building one...",
+"thumbnail": "https://i3.ytimg.com/vi/rSF6nt0TAvo/hqdefault.jpg",
+"duration": "",
+"first_seen": "2026-12-26T21:54:34.811336+00:00",
+"tags": []
+},
 {
 "id": "https://www.servicenow.com/community/performance-analytics-blog/how-we-displayed-only-the-latest-risk-assessment-without/ba-p/3631539",
 "title": "How We Displayed Only the Latest Risk Assessment Without Modifying the Existing Related List",
@@ -1888,23 +1905,6 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-18T05:28:19.825350+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=LoXo6GZxt6g",
-"title": "When Semantics Become Responsibility: The Human Side of Knowledge Graphs with Tara Raafat",
-"url": "https://www.youtube.com/watch?v=LoXo6GZxt6g",
-"source_id": "yt-community",
-"source": "ServiceNow Community",
-"type": "video",
-"group": "official",
-"via": "",
-"author": "ServiceNow Community",
-"published": "2026-12-18T05:14:18+00:00",
-"summary": "Tara Raafat, Head of semantic metadata and knowledge graph at Bloomberg, joins Juan and Tim to discuss the human side of knowledge graph: a record of how people understand their business, written down so a machine can use it. Tara's position is that this is a human project before it is a technical one. Building one...",
-"thumbnail": "https://i1.ytimg.com/vi/LoXo6GZxt6g/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-12-18T05:28:18.692269+00:00",
 "tags": []
 },
 {
@@ -30396,40 +30396,6 @@
 "thumbnail": "https://i3.ytimg.com/vi/JQqc2wMoIZk/hqdefault.jpg",
 "duration": "",
 "first_seen": "2026-09-28T14:00:17.202213+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=jhQpW7IQ9hY",
-"title": "AI Inherits the Business Choices You Never Made with David Krauza",
-"url": "https://www.youtube.com/watch?v=jhQpW7IQ9hY",
-"source_id": "yt-community",
-"source": "ServiceNow Community",
-"type": "video",
-"group": "official",
-"via": "",
-"author": "ServiceNow Community",
-"published": "2026-09-27T15:20:51+00:00",
-"summary": "AI doesn't create your problems. It inherits the business choices you never made and the results nobody owns. David Krauza, VP of Data Strategy and Governance at Comcast, joins Juan and Tim to make the case that most \"data problems\" aren't data problems at all. They are accountability problems, definition problems,...",
-"thumbnail": "https://i3.ytimg.com/vi/jhQpW7IQ9hY/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-09-27T17:00:16.564321+00:00",
-"tags": []
-},
-{
-"id": "https://www.servicenow.com/community/japan-blog/ai%E4%BA%BA%E6%9D%90%E8%82%B2%E6%88%90%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB-%E3%81%AB-%E7%B5%84%E7%B9%94%E7%9A%84%E3%81%AAai%E4%BA%BA%E6%9D%90%E6%BA%96%E5%82%99%E3%81%AE%E6%8C%87%E5%8D%97%E6%9B%B8-%E3%82%92/ba-p/3602062",
-"title": "「AI人材育成のリアル」に「組織的なAI人材準備の指南書」を",
-"url": "https://www.servicenow.com/community/japan-blog/ai%E4%BA%BA%E6%9D%90%E8%82%B2%E6%88%90%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB-%E3%81%AB-%E7%B5%84%E7%B9%94%E7%9A%84%E3%81%AAai%E4%BA%BA%E6%9D%90%E6%BA%96%E5%82%99%E3%81%AE%E6%8C%87%E5%8D%97%E6%9B%B8-%E3%82%92/ba-p/3602062",
-"source_id": "comm-all-articles",
-"source": "Community articles (all boards)",
-"type": "community",
-"group": "official",
-"via": "",
-"author": "Kentaro Suzuki",
-"published": "2026-09-27T14:20:52+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-09-27T17:00:17.073252+00:00",
 "tags": []
 }
 ]
