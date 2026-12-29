@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T07:13:23.539851+00:00",
+  "generated_at": "2026-12-29T20:00:06.844260+00:00",
   "status": [
     {
       "id": "yt-basico",
       "name": "Basico ServiceNow Learning",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBJIhKeKrS5_uMOX0hYDBUw",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.293897+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.691539+00:00"
     },
     {
       "id": "pod-break-point",
@@ -17,7 +17,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.831714+00:00"
+      "fetched_at": "2026-12-29T20:00:04.023987+00:00"
     },
     {
       "id": "pod-cj-the-duke",
@@ -26,7 +26,7 @@
       "ok": true,
       "items": 128,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.874700+00:00"
+      "fetched_at": "2026-12-29T20:00:04.292067+00:00"
     },
     {
       "id": "comm-all-articles",
@@ -35,7 +35,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.348889+00:00"
+      "fetched_at": "2026-12-29T20:00:02.780714+00:00"
     },
     {
       "id": "comm-community-week",
@@ -44,7 +44,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.801270+00:00"
+      "fetched_at": "2026-12-29T20:00:03.959879+00:00"
     },
     {
       "id": "comm-dev-advocate",
@@ -53,7 +53,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.349358+00:00"
+      "fetched_at": "2026-12-29T20:00:02.843368+00:00"
     },
     {
       "id": "comm-dev-blog",
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.349106+00:00"
+      "fetched_at": "2026-12-29T20:00:02.789718+00:00"
     },
     {
       "id": "comm-in-other-news",
@@ -71,7 +71,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.581233+00:00"
+      "fetched_at": "2026-12-29T20:00:03.737750+00:00"
     },
     {
       "id": "comm-now-platform",
@@ -80,7 +80,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.350581+00:00"
+      "fetched_at": "2026-12-29T20:00:02.853724+00:00"
     },
     {
       "id": "news-gnews",
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.653984+00:00"
+      "fetched_at": "2026-12-29T20:00:03.024747+00:00"
     },
     {
       "id": "blog-jace",
@@ -98,70 +98,70 @@
       "ok": true,
       "items": 344,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.365222+00:00"
+      "fetched_at": "2026-12-29T20:00:02.882749+00:00"
     },
     {
       "id": "yt-jace",
       "name": "JaceNow",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFhXCuRTGhtIPuUKj2sGlTw",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.294657+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.692219+00:00"
     },
     {
       "id": "yt-the-duke",
       "name": "Robert, The Duke, Fedoruk",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfhKNeCYiaJQaaKuACKt0Sg",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.346896+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.772016+00:00"
     },
     {
       "id": "yt-servicenow",
       "name": "ServiceNow",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLukrOQYSgsHUR_NSiVZndQ",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.291828+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.689971+00:00"
     },
     {
       "id": "yt-sn911",
       "name": "ServiceNow 911",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXpQCadm49L7FtPlCuOzqbA",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.293481+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.691267+00:00"
     },
     {
       "id": "yt-community",
       "name": "ServiceNow Community",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCBQU8mlFrElxQNR2mo-gLg",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.293071+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.691024+00:00"
     },
     {
       "id": "yt-devprogram",
       "name": "ServiceNow Dev Program",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdXorgCT87YlFRN9n8oJ7_A",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.292313+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.690379+00:00"
     },
     {
       "id": "yt-docs",
       "name": "ServiceNow Documentation",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQjE37R-Y4DTq7kUWPO83Wg",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.292713+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.690714+00:00"
     },
     {
       "id": "blog-snelite",
@@ -170,16 +170,16 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.363442+00:00"
+      "fetched_at": "2026-12-29T20:00:02.873221+00:00"
     },
     {
       "id": "yt-guru",
       "name": "ServiceNow Guru (YouTube)",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxz4zy9PV5nAyHUZiYvtJBQ",
-      "ok": false,
+      "ok": true,
       "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.294383+00:00"
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.691944+00:00"
     },
     {
       "id": "pod-insights",
@@ -188,7 +188,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.792630+00:00"
+      "fetched_at": "2026-12-29T20:00:03.255345+00:00"
     },
     {
       "id": "pod-community",
@@ -197,7 +197,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.663033+00:00"
+      "fetched_at": "2026-12-29T20:00:03.249822+00:00"
     },
     {
       "id": "pod-store-highlights",
@@ -206,7 +206,7 @@
       "ok": true,
       "items": 100,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.167342+00:00"
+      "fetched_at": "2026-12-29T20:00:03.525183+00:00"
     },
     {
       "id": "news-sn-blog-via-gnews",
@@ -215,7 +215,7 @@
       "ok": true,
       "items": 22,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.369991+00:00"
+      "fetched_at": "2026-12-29T20:00:02.891739+00:00"
     },
     {
       "id": "blog-snprotips",
@@ -224,7 +224,7 @@
       "ok": true,
       "items": 50,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.350829+00:00"
+      "fetched_at": "2026-12-29T20:00:02.863084+00:00"
     },
     {
       "id": "pod-xentegra",
@@ -233,16 +233,16 @@
       "ok": true,
       "items": 55,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.393290+00:00"
+      "fetched_at": "2026-12-29T20:00:03.639956+00:00"
     },
     {
       "id": "yt-techtalk-bill",
       "name": "TechTalk with Bill",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMf7pje1x5iZkkEF-Y3PLSA",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 503",
-      "fetched_at": "2026-12-29T07:13:18.346250+00:00"
+      "ok": true,
+      "items": 15,
+      "error": "",
+      "fetched_at": "2026-12-29T20:00:02.761405+00:00"
     },
     {
       "id": "pod-change-agents",
@@ -251,7 +251,7 @@
       "ok": true,
       "items": 9,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:19.088896+00:00"
+      "fetched_at": "2026-12-29T20:00:03.507864+00:00"
     },
     {
       "id": "pod-honor-roll",
@@ -260,7 +260,7 @@
       "ok": true,
       "items": 12,
       "error": "",
-      "fetched_at": "2026-12-29T07:13:18.962948+00:00"
+      "fetched_at": "2026-12-29T20:00:03.377855+00:00"
     }
   ]
 }
