@@ -1,6 +1,23 @@
 {
-"generated_at": "2026-12-29T20:00:06.844260+00:00",
+"generated_at": "2026-12-30T06:36:12.376801+00:00",
 "items": [
+{
+"id": "https://www.servicenow.com/community/developer-blog/stop-guessing-your-build-agent-prompt/ba-p/3631962",
+"title": "Stop Guessing Your Build Agent Prompt",
+"url": "https://www.servicenow.com/community/developer-blog/stop-guessing-your-build-agent-prompt/ba-p/3631962",
+"source_id": "comm-all-articles",
+"source": "Community articles (all boards)",
+"type": "community",
+"group": "official",
+"via": "",
+"author": "CMa_yfield",
+"published": "2026-12-29T20:36:43+00:00",
+"summary": "A Claude skill that verifies your instance BEFORE Build Agent builds anything",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-30T06:36:08.358782+00:00",
+"tags": []
+},
 {
 "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzJEdl9kb3lOV1hmVEs4UkxTOEZuMy1uQVNXdXZqdllVbDZvQzVucWpXWE5YeHAwZklDTkRIQllXWUZVR1k0dEtvMkpCR2dkUDVXQ1FCbjFqelBaYTA5Rnllc3ZxbG5vVXRxNXFDcHpJOTVIcGdQbWZySDF5NUZpaWZ5SU5yTGstdDBsZGdvVzhtX0E3VWV0cFEyaXA?oc=5",
 "title": "ServiceNow (NOW) Lands EY Rollout, Is The Discount To Fair Value Too Wide?",
@@ -225,6 +242,23 @@
 "tags": [
 "MVP"
 ]
+},
+{
+"id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDN3ZENzWXBYVDlzTERiellQSFZkY3Q1MWFSQkdLa2d6djI0YzJJWXFWdDFhRW1uVFRKdjlTRHlaek1nbndnYVIwOXoyUkJWblV6R1libmNUeEQ2QV9xUVZUS0V6bEpQY0U0Z0todDVMVVZNbjNZZHV1TFhudG5FTENiQWR2RXJLSzhzT1cyZ1c?oc=5",
+"title": "- ServiceNow",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDN3ZENzWXBYVDlzTERiellQSFZkY3Q1MWFSQkdLa2d6djI0YzJJWXFWdDFhRW1uVFRKdjlTRHlaek1nbndnYVIwOXoyUkJWblV6R1libmNUeEQ2QV9xUVZUS0V6bEpQY0U0Z0todDVMVVZNbjNZZHV1TFhudG5FTENiQWR2RXJLSzhzT1cyZ1c?oc=5",
+"source_id": "news-sn-blog-via-gnews",
+"source": "servicenow.com blog (via Google News)",
+"type": "news",
+"group": "official",
+"via": "",
+"author": "",
+"published": "2026-12-29T10:31:39+00:00",
+"summary": "ServiceNow",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-24T06:11:27.210163+00:00",
+"tags": []
 },
 {
 "id": "https://www.servicenow.com/community/app-development-blog/servicenow-ui-builder-and-playbooks-from-page-to-portal/ba-p/3631873",
@@ -1183,23 +1217,6 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDN3ZENzWXBYVDlzTERiellQSFZkY3Q1MWFSQkdLa2d6djI0YzJJWXFWdDFhRW1uVFRKdjlTRHlaek1nbndnYVIwOXoyUkJWblV6R1libmNUeEQ2QV9xUVZUS0V6bEpQY0U0Z0todDVMVVZNbjNZZHV1TFhudG5FTENiQWR2RXJLSzhzT1cyZ1c?oc=5",
-"title": "- ServiceNow",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDN3ZENzWXBYVDlzTERiellQSFZkY3Q1MWFSQkdLa2d6djI0YzJJWXFWdDFhRW1uVFRKdjlTRHlaek1nbndnYVIwOXoyUkJWblV6R1libmNUeEQ2QV9xUVZUS0V6bEpQY0U0Z0todDVMVVZNbjNZZHV1TFhudG5FTENiQWR2RXJLSzhzT1cyZ1c?oc=5",
-"source_id": "news-sn-blog-via-gnews",
-"source": "servicenow.com blog (via Google News)",
-"type": "news",
-"group": "official",
-"via": "",
-"author": "",
-"published": "2026-12-22T23:27:17+00:00",
-"summary": "ServiceNow",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-24T06:11:27.210163+00:00",
-"tags": []
-},
-{
 "id": "https://www.servicenow.com/community/developer-advocate-blog/using-any-ai-with-your-servicenow-instance-a-practical-guide-to/ba-p/3630865",
 "title": "Using any AI with your ServiceNow instance: a practical guide to the NowAIKit MCP server",
 "url": "https://www.servicenow.com/community/developer-advocate-blog/using-any-ai-with-your-servicenow-instance-a-practical-guide-to/ba-p/3630865",
@@ -1237,8 +1254,8 @@
 "id": "https://www.servicenow.com/community/developer-blog/scheduled-pdi-maintenance-through-the-holidays/ba-p/3630850",
 "title": "Scheduled PDI maintenance through the holidays",
 "url": "https://www.servicenow.com/community/developer-blog/scheduled-pdi-maintenance-through-the-holidays/ba-p/3630850",
-"source_id": "comm-dev-blog",
-"source": "Community: Developer blog",
+"source_id": "comm-all-articles",
+"source": "Community articles (all boards)",
 "type": "community",
 "group": "official",
 "via": "",
@@ -1661,20 +1678,20 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXBYRThSb3pkOS1lUnFYRHktamlHbnFnLTdvWVJHZ1gwRDVTOWszTHFNdTctaGRVMzRXakdBNlhobnFhLTBWWTdfQmVNd3l3NEFjaE1vR1NFeFJqMHBaLVlwUEQ1aTFjel9ReWk3UzhSUTZTSHlGWDZKLWIybnVJTkxqekE2Rld2TWxnWjNfRTJkbU9wd2cwLVRkRWNfVktZVlpUU2NB?oc=5",
+"id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEFIa3Zna3o4SnRvbGsybllCb1hnMWdOVmNGUDJScm5JR1M0MVFjWnQ5WnNRWTdOODBpOXQyOUx5ampBRDBMYkhnU3ZpeGxza0ktdm1SaVJGcG9MLUJCVkpyU0ZHOG9oWk5JWWtwakxOaVNQSTI0a25nWmUyMU1pU3I3SUtHTHBkWU1nQUwwNHhxa3lnUDRpNjJB?oc=5",
 "title": "Can ServiceNow (NOW) Stock Rally 40% From Here?",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXBYRThSb3pkOS1lUnFYRHktamlHbnFnLTdvWVJHZ1gwRDVTOWszTHFNdTctaGRVMzRXakdBNlhobnFhLTBWWTdfQmVNd3l3NEFjaE1vR1NFeFJqMHBaLVlwUEQ1aTFjel9ReWk3UzhSUTZTSHlGWDZKLWIybnVJTkxqekE2Rld2TWxnWjNfRTJkbU9wd2cwLVRkRWNfVktZVlpUU2NB?oc=5",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEFIa3Zna3o4SnRvbGsybllCb1hnMWdOVmNGUDJScm5JR1M0MVFjWnQ5WnNRWTdOODBpOXQyOUx5ampBRDBMYkhnU3ZpeGxza0ktdm1SaVJGcG9MLUJCVkpyU0ZHOG9oWk5JWWtwakxOaVNQSTI0a25nWmUyMU1pU3I3SUtHTHBkWU1nQUwwNHhxa3lnUDRpNjJB?oc=5",
 "source_id": "news-gnews",
 "source": "Google News: ServiceNow",
 "type": "news",
 "group": "press",
-"via": "Trefis",
+"via": "Yahoo Finance",
 "author": "",
-"published": "2026-12-22T09:07:48+00:00",
+"published": "2026-12-22T11:40:31+00:00",
 "summary": "",
 "thumbnail": "",
 "duration": "",
-"first_seen": "2026-12-22T14:08:11.053440+00:00",
+"first_seen": "2026-12-30T06:36:08.930401+00:00",
 "tags": []
 },
 {
@@ -1692,23 +1709,6 @@
 "thumbnail": "https://i3.ytimg.com/vi/nxGXeF955Zg/hqdefault.jpg",
 "duration": "",
 "first_seen": "2026-12-22T14:08:09.788586+00:00",
-"tags": []
-},
-{
-"id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGQtMm02VVpoaDA2YW16RnhHMVM2STJrNm9UNGJWMUdzVlRjTjBXTjFBdG5Yck54TkU1aGRoVjNkRk92SmVSaHlRWGljREFrcklmTUl5MzQwbVJ4SEZIcVlpRzdMV0NGa3o1ODRuZEZzNm1lNVoydW0xY1p6UkQ3dnZLRXB3czlqZUdaUG8wN3dqZlk5LXI0M1VaN2ZzbUFhWXlXN1lLQ0VwR0tSR2hJdUI2Q3pNWkhpU1ZVZjFR?oc=5",
-"title": "Another ServiceNow sandbox escape raises questions about platform security",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGQtMm02VVpoaDA2YW16RnhHMVM2STJrNm9UNGJWMUdzVlRjTjBXTjFBdG5Yck54TkU1aGRoVjNkRk92SmVSaHlRWGljREFrcklmTUl5MzQwbVJ4SEZIcVlpRzdMV0NGa3o1ODRuZEZzNm1lNVoydW0xY1p6UkQ3dnZLRXB3czlqZUdaUG8wN3dqZlk5LXI0M1VaN2ZzbUFhWXlXN1lLQ0VwR0tSR2hJdUI2Q3pNWkhpU1ZVZjFR?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "CSO Online",
-"author": "",
-"published": "2026-12-22T02:06:07+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-22T14:08:11.052554+00:00",
 "tags": []
 },
 {
@@ -1845,6 +1845,23 @@
 "thumbnail": "https://i3.ytimg.com/vi/29uPpreU7bM/hqdefault.jpg",
 "duration": "",
 "first_seen": "2026-12-21T15:30:09.204374+00:00",
+"tags": []
+},
+{
+"id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGQtMm02VVpoaDA2YW16RnhHMVM2STJrNm9UNGJWMUdzVlRjTjBXTjFBdG5Yck54TkU1aGRoVjNkRk92SmVSaHlRWGljREFrcklmTUl5MzQwbVJ4SEZIcVlpRzdMV0NGa3o1ODRuZEZzNm1lNVoydW0xY1p6UkQ3dnZLRXB3czlqZUdaUG8wN3dqZlk5LXI0M1VaN2ZzbUFhWXlXN1lLQ0VwR0tSR2hJdUI2Q3pNWkhpU1ZVZjFR?oc=5",
+"title": "Another ServiceNow sandbox escape raises questions about platform security",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGQtMm02VVpoaDA2YW16RnhHMVM2STJrNm9UNGJWMUdzVlRjTjBXTjFBdG5Yck54TkU1aGRoVjNkRk92SmVSaHlRWGljREFrcklmTUl5MzQwbVJ4SEZIcVlpRzdMV0NGa3o1ODRuZEZzNm1lNVoydW0xY1p6UkQ3dnZLRXB3czlqZUdaUG8wN3dqZlk5LXI0M1VaN2ZzbUFhWXlXN1lLQ0VwR0tSR2hJdUI2Q3pNWkhpU1ZVZjFR?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "CSO Online",
+"author": "",
+"published": "2026-12-21T08:00:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-22T14:08:11.052554+00:00",
 "tags": []
 },
 {
@@ -3654,23 +3671,6 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2pSS0NJNXFnNER3eFhaR3pGSmRfVWhvSGxaMlpnei1xaGFoSW1QWDNnbzNSZ2tKV2hhUnRSa21NZXBxUmNiNUhwYlBDT0ZhdE9feDkybVpvUUUwNjQ0TmJTWVlUdTk0b3pCVVhuU20xRzR4RnhkOXhOYzBCcVBRdjBDU0tBdGw4aTVsNDhBZ3RwTkhCWkN0TWt0NA?oc=5",
-"title": "Is It Too Early To Buy ServiceNow Stock?",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2pSS0NJNXFnNER3eFhaR3pGSmRfVWhvSGxaMlpnei1xaGFoSW1QWDNnbzNSZ2tKV2hhUnRSa21NZXBxUmNiNUhwYlBDT0ZhdE9feDkybVpvUUUwNjQ0TmJTWVlUdTk0b3pCVVhuU20xRzR4RnhkOXhOYzBCcVBRdjBDU0tBdGw4aTVsNDhBZ3RwTkhCWkN0TWt0NA?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "Yahoo Finance",
-"author": "",
-"published": "2026-12-14T12:13:59+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-22T23:11:07.108765+00:00",
-"tags": []
-},
-{
 "id": "https://www.servicenow.com/community/developer-blog/live-connect-where-the-value-can-be-seen/ba-p/3623220",
 "title": "Live Connect - where the value can be seen",
 "url": "https://www.servicenow.com/community/developer-blog/live-connect-where-the-value-can-be-seen/ba-p/3623220",
@@ -3685,6 +3685,23 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-18T22:02:31.309302+00:00",
+"tags": []
+},
+{
+"id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2pSS0NJNXFnNER3eFhaR3pGSmRfVWhvSGxaMlpnei1xaGFoSW1QWDNnbzNSZ2tKV2hhUnRSa21NZXBxUmNiNUhwYlBDT0ZhdE9feDkybVpvUUUwNjQ0TmJTWVlUdTk0b3pCVVhuU20xRzR4RnhkOXhOYzBCcVBRdjBDU0tBdGw4aTVsNDhBZ3RwTkhCWkN0TWt0NA?oc=5",
+"title": "Is It Too Early To Buy ServiceNow Stock?",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2pSS0NJNXFnNER3eFhaR3pGSmRfVWhvSGxaMlpnei1xaGFoSW1QWDNnbzNSZ2tKV2hhUnRSa21NZXBxUmNiNUhwYlBDT0ZhdE9feDkybVpvUUUwNjQ0TmJTWVlUdTk0b3pCVVhuU20xRzR4RnhkOXhOYzBCcVBRdjBDU0tBdGw4aTVsNDhBZ3RwTkhCWkN0TWt0NA?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "Yahoo Finance",
+"author": "",
+"published": "2026-12-14T08:00:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-22T23:11:07.108765+00:00",
 "tags": []
 },
 {
@@ -5764,6 +5781,23 @@
 "tags": []
 },
 {
+"id": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdUhhdzc2THRmSWR6RmszcXFMeWh5ZmNiTGlHenl4OEtLVktsa1JaTXZMOHFOelhTX09PYjZneHlUekktWUo4bnZCTjZtWVYzUWJVRkdDSnJEa0NLZlBGZEV0NDNmZUlZY0NCZWtRS3B4MTJKV2I5aW9IbmxUbFFJUkZGeUUxWG5OTzdXNk91Q0ZmYXNiWXozRW5zd0tnNmdEVXNUcldQQWlmOWRyU1ZVbzRweFNieHVRZVl3dVE3MlVRclN3YkR5QWxTb2dOeUZYN2hyenJTc0dpaWExcThtVEpvSHA1YVRFVjllblAtWkVYdTNCdDFfSUVvQmVDeUxJQnROUDE2dlVBVDVvSzZiR0xSVzg?oc=5",
+"title": "ServiceNow CEO Bill McDermott on the Path to $1 Trillion and the Future of AI Agents",
+"url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdUhhdzc2THRmSWR6RmszcXFMeWh5ZmNiTGlHenl4OEtLVktsa1JaTXZMOHFOelhTX09PYjZneHlUekktWUo4bnZCTjZtWVYzUWJVRkdDSnJEa0NLZlBGZEV0NDNmZUlZY0NCZWtRS3B4MTJKV2I5aW9IbmxUbFFJUkZGeUUxWG5OTzdXNk91Q0ZmYXNiWXozRW5zd0tnNmdEVXNUcldQQWlmOWRyU1ZVbzRweFNieHVRZVl3dVE3MlVRclN3YkR5QWxTb2dOeUZYN2hyenJTc0dpaWExcThtVEpvSHA1YVRFVjllblAtWkVYdTNCdDFfSUVvQmVDeUxJQnROUDE2dlVBVDVvSzZiR0xSVzg?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "WSJ",
+"author": "",
+"published": "2026-12-04T08:00:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-30T06:36:08.929812+00:00",
+"tags": []
+},
+{
 "id": "https://www.youtube.com/watch?v=5k24h5UD8-8",
 "title": "Removing barriers, unlocking potential: Embracing every ability",
 "url": "https://www.youtube.com/watch?v=5k24h5UD8-8",
@@ -6070,23 +6104,6 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3lEcjBydFkybHlXWG1Na3FKMnJxSmE5akVUNXVYTEFSVlZ5VVN3QmM4Z25MM2owVXpTUDhodkNNWUR5WjRTOVEzdWdiMHFQSjhOdDB0Q1BCYTFpZXozRkFULTIzY2dFazI2eVdfSlFpS0h5b1B0bThMam4xQm9VZXpLS2NBaUpxeFY3WFotcGMtODJhNG9fbXJmNEVnVFhid19HZVNENkpaZw?oc=5",
-"title": "Salesforce introduces AI migration tool to win over ServiceNow customers",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3lEcjBydFkybHlXWG1Na3FKMnJxSmE5akVUNXVYTEFSVlZ5VVN3QmM4Z25MM2owVXpTUDhodkNNWUR5WjRTOVEzdWdiMHFQSjhOdDB0Q1BCYTFpZXozRkFULTIzY2dFazI2eVdfSlFpS0h5b1B0bThMam4xQm9VZXpLS2NBaUpxeFY3WFotcGMtODJhNG9fbXJmNEVnVFhid19HZVNENkpaZw?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "Superpower Daily",
-"author": "",
-"published": "2026-12-03T10:14:01+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-04T07:57:52.918685+00:00",
-"tags": []
-},
-{
 "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemZoc0tkemV3cl9CWkYwR3EyQWx5QjZaRGVsX3RqX2xKQ3NxdmlaQjh5Vnd1M0kzR2RhRDRhRnc3ZW14d2NzLTJNcnlfRDl4WkQ4QmZMdlZZZHJpX0VHWkVGaEdqSmxwUXl6ZUtqNmgtX2tGTE1aNjlXMXZRdkdEWmNmZGRFVG1ZZlgwWXBNWGRZUlpYUlBPczB4TmZCdUhfTHJKZ2Z1eFRjR05hYkhWVjhlQVFVMElHM1FVNkN0MGdidFRZ?oc=5",
 "title": "TBM Council and ServiceNow Embed Global TBM Standards in ServiceNow AI Platform",
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemZoc0tkemV3cl9CWkYwR3EyQWx5QjZaRGVsX3RqX2xKQ3NxdmlaQjh5Vnd1M0kzR2RhRDRhRnc3ZW14d2NzLTJNcnlfRDl4WkQ4QmZMdlZZZHJpX0VHWkVGaEdqSmxwUXl6ZUtqNmgtX2tGTE1aNjlXMXZRdkdEWmNmZGRFVG1ZZlgwWXBNWGRZUlpYUlBPczB4TmZCdUhfTHJKZ2Z1eFRjR05hYkhWVjhlQVFVMElHM1FVNkN0MGdidFRZ?oc=5",
@@ -6101,6 +6118,23 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-04T07:57:52.918152+00:00",
+"tags": []
+},
+{
+"id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3lEcjBydFkybHlXWG1Na3FKMnJxSmE5akVUNXVYTEFSVlZ5VVN3QmM4Z25MM2owVXpTUDhodkNNWUR5WjRTOVEzdWdiMHFQSjhOdDB0Q1BCYTFpZXozRkFULTIzY2dFazI2eVdfSlFpS0h5b1B0bThMam4xQm9VZXpLS2NBaUpxeFY3WFotcGMtODJhNG9fbXJmNEVnVFhid19HZVNENkpaZw?oc=5",
+"title": "Salesforce introduces AI migration tool to win over ServiceNow customers",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3lEcjBydFkybHlXWG1Na3FKMnJxSmE5akVUNXVYTEFSVlZ5VVN3QmM4Z25MM2owVXpTUDhodkNNWUR5WjRTOVEzdWdiMHFQSjhOdDB0Q1BCYTFpZXozRkFULTIzY2dFazI2eVdfSlFpS0h5b1B0bThMam4xQm9VZXpLS2NBaUpxeFY3WFotcGMtODJhNG9fbXJmNEVnVFhid19HZVNENkpaZw?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "Superpower Daily",
+"author": "",
+"published": "2026-12-03T08:00:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-04T07:57:52.918685+00:00",
 "tags": []
 },
 {
@@ -29586,40 +29620,6 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-10-01T22:43:27.338461+00:00",
-"tags": []
-},
-{
-"id": "https://www.servicenow.com/community/platform-owners-blog/ai-readiness-is-a-trust-problem-first-takeaways-from-the-first/ba-p/3604361",
-"title": "AI Readiness Is a Trust Problem First -- Takeaways from the first Platform Owner Academy",
-"url": "https://www.servicenow.com/community/platform-owners-blog/ai-readiness-is-a-trust-problem-first-takeaways-from-the-first/ba-p/3604361",
-"source_id": "comm-all-articles",
-"source": "Community articles (all boards)",
-"type": "community",
-"group": "official",
-"via": "",
-"author": "RoxanneZ",
-"published": "2026-09-30T22:56:52+00:00",
-"summary": "If you missed our first Platform Owners Academy webinar, fret not! Read this blog to learn about how your peers are establishing AI readiness and join the conversation.",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-10-01T05:59:55.855996+00:00",
-"tags": []
-},
-{
-"id": "https://www.servicenow.com/community/developer-blog/using-microsoft-entra-id-to-secure-servicenow-integrations/ba-p/3604333",
-"title": "Using Microsoft Entra ID to Secure ServiceNow Integrations",
-"url": "https://www.servicenow.com/community/developer-blog/using-microsoft-entra-id-to-secure-servicenow-integrations/ba-p/3604333",
-"source_id": "comm-dev-blog",
-"source": "Community: Developer blog",
-"type": "community",
-"group": "official",
-"via": "",
-"author": "Jeff Benedict",
-"published": "2026-09-30T20:15:41+00:00",
-"summary": "Using Entra ID as the authentication provider for both inbound and outbound REST web services",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-09-30T22:18:46.432772+00:00",
 "tags": []
 }
 ]
