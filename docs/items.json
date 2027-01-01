@@ -1,6 +1,23 @@
 {
-"generated_at": "2027-01-01T06:59:42.868441+00:00",
+"generated_at": "2027-01-01T19:54:57.606883+00:00",
 "items": [
+{
+"id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXA0M1FMSU1FcV9oZkdhdlBOZDBzODRmQjRlSUxMYnRZcUpGd3lMQ3JFUWtiOU5Hblk4RkhEa21pSk5MNEs3OEgwZHNrY3VlVkJsenE5VF9BZmljRmJmdmZBcDAta0Vfc3FJSUtTTHJHLXA3VFdULXRIUWY4MkpqTXprdngxMnN3QnJLVy0tNWc3ZU5XZlY4dlA5WkNIQkhUWHdjcURwYndLVXM0dEdJ?oc=5",
+"title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXA0M1FMSU1FcV9oZkdhdlBOZDBzODRmQjRlSUxMYnRZcUpGd3lMQ3JFUWtiOU5Hblk4RkhEa21pSk5MNEs3OEgwZHNrY3VlVkJsenE5VF9BZmljRmJmdmZBcDAta0Vfc3FJSUtTTHJHLXA3VFdULXRIUWY4MkpqTXprdngxMnN3QnJLVy0tNWc3ZU5XZlY4dlA5WkNIQkhUWHdjcURwYndLVXM0dEdJ?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "24/7 Wall St.",
+"author": "",
+"published": "2027-01-01T16:57:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2027-01-01T19:54:54.545957+00:00",
+"tags": []
+},
 {
 "id": "https://www.servicenow.com/community/servicenow-university-community/a-year-of-learning-growth-and-community-here-s-to-2027/ba-p/3632354",
 "title": "A Year of Learning, Growth, and Community. Here’s to 2027 🚀",
@@ -410,6 +427,23 @@
 "tags": []
 },
 {
+"id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGtPZFdDVjdEMkcxNlA0azQtZVVkN05GTXlKUHc2SEl1b1ZPOERxa2tPbGZwUnBsX25USW42Tnd3ZEhDY0F3UzU4MG45UnRzY3ZtVnNGTG93ajlmT3FyUGxaY0kwWFZHMzFOaG5NZGY4dUdObTM3SXBJNkdQWF90WUk4amJyVktmQm9kbEI0VWttMHU5c2JWaEVNMks?oc=5",
+"title": "ServiceNow Stock Lost About Half As Its Cash Grew",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGtPZFdDVjdEMkcxNlA0azQtZVVkN05GTXlKUHc2SEl1b1ZPOERxa2tPbGZwUnBsX25USW42Tnd3ZEhDY0F3UzU4MG45UnRzY3ZtVnNGTG93ajlmT3FyUGxaY0kwWFZHMzFOaG5NZGY4dUdObTM3SXBJNkdQWF90WUk4amJyVktmQm9kbEI0VWttMHU5c2JWaEVNMks?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "Yahoo Finance",
+"author": "",
+"published": "2026-12-30T12:55:12+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2027-01-01T19:54:54.544850+00:00",
+"tags": []
+},
+{
 "id": "https://www.youtube.com/shorts/Y9X7fxn0DkE",
 "title": "Developer Sandbox REST APIs in ServiceNow Brazil Release",
 "url": "https://www.youtube.com/shorts/Y9X7fxn0DkE",
@@ -458,23 +492,6 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-30T23:44:14.271117+00:00",
-"tags": []
-},
-{
-"id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNIWVBsQy1kMk9zLTRxX29zWGxsSTVReXNGWXJKcFhpZkMyLTB2aUIyRzZFdmZaY244YTBIdmh0UVFUZkFmXzRvc0owblhGQlpoSUNtTEUyZDVFUDI2WUo2S2s5QWNScndyLS1PanR1ZWFpZzIzV0NXY1hEVE5lVFNuM0J6SjF3ZGdoWExlV215WDRtUE9UYnVfMFBia3ZjNzY0dDhuT1dFUVFweHc?oc=5",
-"title": "ServiceNow Stock Lost About Half As Its Cash Grew",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNIWVBsQy1kMk9zLTRxX29zWGxsSTVReXNGWXJKcFhpZkMyLTB2aUIyRzZFdmZaY244YTBIdmh0UVFUZkFmXzRvc0owblhGQlpoSUNtTEUyZDVFUDI2WUo2S2s5QWNScndyLS1PanR1ZWFpZzIzV0NXY1hEVE5lVFNuM0J6SjF3ZGdoWExlV215WDRtUE9UYnVfMFBia3ZjNzY0dDhuT1dFUVFweHc?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "Trefis",
-"author": "",
-"published": "2026-12-30T09:29:35+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-30T23:44:15.160762+00:00",
 "tags": []
 },
 {
@@ -996,6 +1013,23 @@
 "tags": []
 },
 {
+"id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
+"title": "ServiceNow Zero-Day Gave Agencies 3 Days to Patch",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "shattered.io",
+"author": "",
+"published": "2026-12-27T04:02:13+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-27T13:24:45.448070+00:00",
+"tags": []
+},
+{
 "id": "https://www.youtube.com/watch?v=rSF6nt0TAvo",
 "title": "When Semantics Become Responsibility: The Human Side of Knowledge Graphs with Tara Raafat",
 "url": "https://www.youtube.com/watch?v=rSF6nt0TAvo",
@@ -1112,23 +1146,6 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-25T22:58:38.377307+00:00",
-"tags": []
-},
-{
-"id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
-"title": "ServiceNow Zero-Day Gave Agencies 3 Days to Patch",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "shattered.io",
-"author": "",
-"published": "2026-12-25T08:00:00+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-27T13:24:45.448070+00:00",
 "tags": []
 },
 {
@@ -1489,23 +1506,6 @@
 "tags": []
 },
 {
-"id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmxPaVZPaE9VeWtFY2Izb2NCLVBFVlJQMWtsSXlZTm5nRWtGV0RZRHV4bWEzLVVDU0o5eUt6bFJGZ1hCelFTSVhjV0xtd204NXVlRUtGdlRrUi1heWMtaC11SWdfVWxXeFg0cm9hRVNLVGVZU0Y2V3ZLcEttaXJMOVlxbw?oc=5",
-"title": "ServiceNow: AI Unlocks Revenue Growth (NOW)",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmxPaVZPaE9VeWtFY2Izb2NCLVBFVlJQMWtsSXlZTm5nRWtGV0RZRHV4bWEzLVVDU0o5eUt6bFJGZ1hCelFTSVhjV0xtd204NXVlRUtGdlRrUi1heWMtaC11SWdfVWxXeFg0cm9hRVNLVGVZU0Y2V3ZLcEttaXJMOVlxbw?oc=5",
-"source_id": "news-gnews",
-"source": "Google News: ServiceNow",
-"type": "news",
-"group": "press",
-"via": "Seeking Alpha",
-"author": "",
-"published": "2026-12-23T15:11:53+00:00",
-"summary": "",
-"thumbnail": "",
-"duration": "",
-"first_seen": "2026-12-23T23:00:47.504474+00:00",
-"tags": []
-},
-{
 "id": "https://www.youtube.com/shorts/wFZ_CpdR7CQ",
 "title": "Same Process, Different App: Making ServiceNow Build Agent Consistent",
 "url": "https://www.youtube.com/shorts/wFZ_CpdR7CQ",
@@ -1622,6 +1622,23 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-12-24T06:11:27.525091+00:00",
+"tags": []
+},
+{
+"id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmxPaVZPaE9VeWtFY2Izb2NCLVBFVlJQMWtsSXlZTm5nRWtGV0RZRHV4bWEzLVVDU0o5eUt6bFJGZ1hCelFTSVhjV0xtd204NXVlRUtGdlRrUi1heWMtaC11SWdfVWxXeFg0cm9hRVNLVGVZU0Y2V3ZLcEttaXJMOVlxbw?oc=5",
+"title": "ServiceNow: AI Unlocks Revenue Growth (NOW)",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmxPaVZPaE9VeWtFY2Izb2NCLVBFVlJQMWtsSXlZTm5nRWtGV0RZRHV4bWEzLVVDU0o5eUt6bFJGZ1hCelFTSVhjV0xtd204NXVlRUtGdlRrUi1heWMtaC11SWdfVWxXeFg0cm9hRVNLVGVZU0Y2V3ZLcEttaXJMOVlxbw?oc=5",
+"source_id": "news-gnews",
+"source": "Google News: ServiceNow",
+"type": "news",
+"group": "press",
+"via": "Seeking Alpha",
+"author": "",
+"published": "2026-12-23T08:00:00+00:00",
+"summary": "",
+"thumbnail": "",
+"duration": "",
+"first_seen": "2026-12-23T23:00:47.504474+00:00",
 "tags": []
 },
 {
@@ -29025,40 +29042,6 @@
 "thumbnail": "",
 "duration": "",
 "first_seen": "2026-10-04T05:57:48.901050+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/shorts/ezcmRN5Vabc",
-"title": "Workflow Data Fabric in 30 Seconds",
-"url": "https://www.youtube.com/shorts/ezcmRN5Vabc",
-"source_id": "yt-devprogram",
-"source": "ServiceNow Dev Program",
-"type": "video",
-"group": "official",
-"via": "",
-"author": "ServiceNow Dev Program",
-"published": "2026-10-03T11:00:08+00:00",
-"summary": "Karteek and Sujan explain what Workflow Data Fabric means. It's ServiceNow's unified data foundation. It connects to enterprise data across your systems, adds context through metadata and makes that data available to workflows, analytics and AI agents. ServiceNow fetches the data live from the source when it's needed,...",
-"thumbnail": "https://i2.ytimg.com/vi/ezcmRN5Vabc/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-10-03T11:42:46.679921+00:00",
-"tags": []
-},
-{
-"id": "https://www.youtube.com/watch?v=2c_onHJFLuY",
-"title": "Platform Academy What's New in Australia for Authentication",
-"url": "https://www.youtube.com/watch?v=2c_onHJFLuY",
-"source_id": "yt-community",
-"source": "ServiceNow Community",
-"type": "video",
-"group": "official",
-"via": "",
-"author": "ServiceNow Community",
-"published": "2026-10-03T07:00:07+00:00",
-"summary": "",
-"thumbnail": "https://i3.ytimg.com/vi/2c_onHJFLuY/hqdefault.jpg",
-"duration": "",
-"first_seen": "2026-10-03T11:42:46.705115+00:00",
 "tags": []
 }
 ]
